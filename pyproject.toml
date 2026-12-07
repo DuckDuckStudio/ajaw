@@ -55,7 +55,7 @@ dev = [
     "pytest-cov~=7.1.0",
     "requests~=2.34.2",
     "ruff~=0.17.0",
-    "ty~=0.0.74",
+    "ty>=0.0.74,<1.2.0",
 ]
 
 [tool.pylint.MAIN]
